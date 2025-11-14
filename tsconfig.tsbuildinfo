@@ -1,0 +1,1 @@
+{"root":["./src/consumer1.ts","./src/index.ts","./src/producer.ts","./src/pubsubserver.ts"],"version":"5.8.3"}
